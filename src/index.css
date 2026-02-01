@@ -1,0 +1,41 @@
+/* Discord-inspired dark theme */
+:root {
+  /* Discord dark theme palette */
+  --bg-primary: #202225;
+  --bg-secondary: #292b2f;
+  --bg-tertiary: #2f3136;
+  --bg-elevated: #36393f;
+  --bg-hover: #3a3d42;
+  --bg-input: #40444b;
+  
+  --text-primary: #dcddde;
+  --text-secondary: #b9bbbe;
+  --text-muted: #72767d;
+  
+  --accent: #5865f2;
+  --accent-hover: #4752c4;
+  --accent-success: #3ba55d;
+  --accent-warning: #faa61a;
+  
+  --border-subtle: #202225;
+  --border-default: #2f3136;
+  
+  --font-sans: 'gg sans', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  height: 100vh;
+}
